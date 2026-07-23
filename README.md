@@ -13,3 +13,6 @@ Organization-wide community health files and the public org profile for
 
 RADIS hosts **multiple applications**. Peoplio (HRMS) is the first; more products
 will be added as peer repositories under this organization.
+
+| [`REPOSITORY_POLICIES.md`](./REPOSITORY_POLICIES.md) | Org/repo policies, roles, rulesets, Advanced Security status |
+| [`scripts/apply-team-protections.sh`](./scripts/apply-team-protections.sh) | Apply peoplio-* branch rulesets after upgrading to GitHub Team |
