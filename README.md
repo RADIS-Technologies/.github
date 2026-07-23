@@ -1,0 +1,15 @@
+# RADIS-Technologies `.github`
+
+Organization-wide community health files and the public org profile for
+**[RADIS NextGen Technologies](https://github.com/RADIS-Technologies)**.
+
+| Path | Purpose |
+|------|---------|
+| [`profile/README.md`](./profile/README.md) | Organization profile (shown on the org overview) |
+| [`SECURITY.md`](./SECURITY.md) | Vulnerability reporting policy |
+| [`CODE_OF_CONDUCT.md`](./CODE_OF_CONDUCT.md) | Community standards |
+| [`CONTRIBUTING.md`](./CONTRIBUTING.md) | Contribution defaults |
+| [`SUPPORT.md`](./SUPPORT.md) | Where to get help |
+
+RADIS hosts **multiple applications**. Peoplio (HRMS) is the first; more products
+will be added as peer repositories under this organization.
