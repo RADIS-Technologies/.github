@@ -3,6 +3,18 @@
 This document describes organization and repository governance for
 **RADIS NextGen Technologies**.
 
+## Repositories
+
+| Repository | Product | Visibility | Hosting |
+|------------|---------|------------|---------|
+| `peoplio-backend`, `peoplio-frontend` | Peoplio | private | Railway, deployed from `main` |
+| `peoplio-mobile` | Peoplio | private | App Store / Play Store builds, EAS updates |
+| `peoplio-infra` | Peoplio | private | AWS CDK, kept for the AWS path |
+| `campus-safe` | Campus-Safe | private | Railway (api, console), deployed from `main` |
+| `radis-web` | RADIS home page | private | Railway, deployed from `main` |
+| `playground` | Playground | private | Local only |
+| `.github` | Org profile and policies | public | None |
+
 ## Plan constraints (current)
 
 Org plan: **GitHub Free**.
@@ -43,6 +55,18 @@ run:
 
 - **Public** `.github`: secret scanning + push protection enabled
 - **Private** peoplio-*: blocked until GHAS / Secret Protection is purchased
+
+### Gaps today
+
+Measured on 2026-12-05. Not yet aligned with the rules above:
+
+| Repository | Squash only | Delete head branch on merge | Team grants |
+|------------|-------------|-----------------------------|-------------|
+| `campus-safe`, `radis-web`, `playground` | No (merge commit and rebase allowed) | No | None (owners only) |
+
+Dependabot alerts are on for all repositories. Private repositories have no secret scanning
+(needs Advanced Security) and no branch protection (needs GitHub Team). Align the three
+repositories above when a second contributor joins or Team is bought.
 
 ## Repository roles (teams)
 
