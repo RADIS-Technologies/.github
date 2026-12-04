@@ -8,22 +8,37 @@ cadence, and stack choices — while sharing company-wide engineering standards.
 
 ## Products
 
-### Peoplio — HRMS portal
+| Product | What it is | Repositories |
+|---------|------------|--------------|
+| **Peoplio** | Multi-tenant HR and field-sales SaaS: people, leave, attendance, payroll workflows, field teams, AI assistant | [backend](https://github.com/RADIS-Technologies/peoplio-backend) · [frontend](https://github.com/RADIS-Technologies/peoplio-frontend) · [mobile](https://github.com/RADIS-Technologies/peoplio-mobile) · [infra](https://github.com/RADIS-Technologies/peoplio-infra) |
+| **Campus-Safe** | Network filtering and attribution for institutions (prototype) | [campus-safe](https://github.com/RADIS-Technologies/campus-safe) |
+| **RADIS home page** | Public site of RADIS Next Gen Technologies, [radisnext.com](https://radisnext.com) | [radis-web](https://github.com/RADIS-Technologies/radis-web) |
+| **Playground** | Internal WhatsApp monthly payment checklist automation | [playground](https://github.com/RADIS-Technologies/playground) |
 
-Multi-tenant HR management SaaS (people, leave, attendance, payroll workflows,
-and more). Web, API, mobile, and infrastructure are split across dedicated repos:
+### Peoplio
 
-| Repo | Role |
-|------|------|
-| [peoplio-backend](https://github.com/RADIS-Technologies/peoplio-backend) | API & domain services |
-| [peoplio-frontend](https://github.com/RADIS-Technologies/peoplio-frontend) | Web application |
-| [peoplio-mobile](https://github.com/RADIS-Technologies/peoplio-mobile) | Native mobile companion |
-| [peoplio-infra](https://github.com/RADIS-Technologies/peoplio-infra) | Cloud infrastructure (AWS CDK) |
+Four independent repositories, one per stack:
 
-### Future products
+| Repo | Role | Stack |
+|------|------|-------|
+| [peoplio-backend](https://github.com/RADIS-Technologies/peoplio-backend) | API and domain services, database per tenant | Express, TypeScript, MongoDB |
+| [peoplio-frontend](https://github.com/RADIS-Technologies/peoplio-frontend) | Web application | React, Vite |
+| [peoplio-mobile](https://github.com/RADIS-Technologies/peoplio-mobile) | iOS and Android companion | React Native, Expo |
+| [peoplio-infra](https://github.com/RADIS-Technologies/peoplio-infra) | Cloud infrastructure as code (kept for the AWS path) | AWS CDK |
 
-This organization is intentionally **multi-application**. Additional products will
-appear here as first-class peers of Peoplio — not as subfolders of a single app.
+### Campus-Safe
+
+A pnpm monorepo: control plane API (Fastify, Postgres with row-level security), signed policy
+bundles, and a DNS data plane (dnsdist). Design and research are in the repo's `docs/`.
+
+### Hosting
+
+Production services run on Railway, one project per product, deployed from `main`.
+
+### More products
+
+The organization is intentionally **multi-application**. New products arrive as first-class
+peers, each with its own repositories, README and release cadence.
 
 ---
 
